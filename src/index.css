@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* COLORS */
+@theme {
+  /* --color-*: initial; */
+  --color-white: #fff;
+  --color-black: #000;
+  --color-gray-950: #2a2a2a;
+  --color-gray-700: #4c545c;
+  --color-gray-500: #9eabb2;
+  --color-gray-50: #f5f7f7;
+  --color-green-500: #26bba4;
+  --color-green-300: #5dccbb;
+  --color-blue-500: #6174ff;
+  --color-blue-400: #8897ff;
+  --color-gradient1: #4f4f4f;
+  --color-gradient2: #6d6d6d;
+  --color-darker: #1faa95;
+}
+
+/* FONTS */
+@theme {
+  --font-display: "Bai Jamjuree", sans-serif;
+}
+
+@layer components {
+  .gradient-1 {
+    @apply bg-linear-to-r from-gradient1 to-black;
+  }
+
+  .gradient-2 {
+    @apply bg-linear-to-r from-gradient2 to-black;
+  }
+
+  .btn {
+    @apply w-79.5 h-14 rounded-3xl text-white font-semibold text-xl leading-[150%] tracking-[0.5px] cursor-pointer font-display shadow-[0_5px_5px_-3px_rgba(0,0,0,0.9)];
+  }
+  .btn-green {
+    @apply bg-green-500 hover:bg-green-300;
+  }
+  .btn-blue {
+    @apply bg-blue-500 hover:bg-blue-400;
+  }
+
+  .section {
+    @apply flex flex-col gap-18 items-center w-78;
+  }
+}
